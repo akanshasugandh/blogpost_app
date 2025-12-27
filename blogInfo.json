@@ -1,0 +1,25 @@
+{
+  "posts": [
+    {
+      "id": "51e3",
+      "title": "Yoga",
+      "body": "History couldn't stop embracing the miracles of this Yoga.",
+      "author": "Krish",
+      "commentsOn": false
+    },
+    {
+      "id": "5082",
+      "title": "Career Direction",
+      "body": "Your work should showcase your passion and dedication",
+      "author": "Anushka",
+      "commentsOn": true
+    },
+    {
+      "title": "Hobbies",
+      "body": "Spending some time on your hobby which could be anything say dancing, singing, painting, writing etc is good once in a while.",
+      "author": "Prithvi",
+      "commentsOn": true,
+      "id": "3348"
+    }
+  ]
+}

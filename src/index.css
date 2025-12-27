@@ -1,0 +1,22 @@
+.card{
+    width: 95% !important;
+    height: 650px  !important;
+    box-shadow: 10px 10px 5px 10px turquoise;
+    margin: 20px;
+    padding: 20px;
+
+}
+
+.img{
+    background-image: url("../src/assets/images/blog-scaled.jpg");
+}
+
+.form-container{
+    
+    display: flex;
+    align-self: center;
+}
+
+label{
+    width: 300px;
+}
